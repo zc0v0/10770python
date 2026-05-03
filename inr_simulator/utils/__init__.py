@@ -1,0 +1,1 @@
+from .font_config import setup_chinese_font, get_system_chinese_font
